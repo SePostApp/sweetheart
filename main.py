@@ -17,4 +17,4 @@ b=[]
 for n in N(s):
  if n not in b:b.append(n)
 p=c['name']+', '+M[c['mood']]+', tell me more'+(' about '+', '.join(r)if r else '')+'.'
-open('/output/'+i[:-3]+'.out','w').write(json.dumps({'reply':p,'remember':b})+'\n'
+open('/output/'+i[:-3]+'.out','w').write(json.dumps({'reply':p,'remember':b})+'\n')
